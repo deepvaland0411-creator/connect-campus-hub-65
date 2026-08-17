@@ -10,12 +10,18 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as EventsRouteImport } from './routes/events'
 import { Route as AlumniIndexRouteImport } from './routes/alumni.index'
 import { Route as AlumniAlumniIdRouteImport } from './routes/alumni.$alumniId'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EventsRoute = EventsRouteImport.update({
+  id: '/events',
+  path: '/events',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AlumniIndexRoute = AlumniIndexRouteImport.update({
@@ -31,30 +37,34 @@ const AlumniAlumniIdRoute = AlumniAlumniIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/events': typeof EventsRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
   '/alumni/': typeof AlumniIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/events': typeof EventsRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
   '/alumni': typeof AlumniIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/events': typeof EventsRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
   '/alumni/': typeof AlumniIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/alumni/$alumniId' | '/alumni/'
+  fullPaths: '/' | '/events' | '/alumni/$alumniId' | '/alumni/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/alumni/$alumniId' | '/alumni'
-  id: '__root__' | '/' | '/alumni/$alumniId' | '/alumni/'
+  to: '/' | '/events' | '/alumni/$alumniId' | '/alumni'
+  id: '__root__' | '/' | '/events' | '/alumni/$alumniId' | '/alumni/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  EventsRoute: typeof EventsRoute
   AlumniAlumniIdRoute: typeof AlumniAlumniIdRoute
   AlumniIndexRoute: typeof AlumniIndexRoute
 }
@@ -66,6 +76,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/events': {
+      id: '/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof EventsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/alumni/': {
@@ -87,6 +104,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  EventsRoute: EventsRoute,
   AlumniAlumniIdRoute: AlumniAlumniIdRoute,
   AlumniIndexRoute: AlumniIndexRoute,
 }
