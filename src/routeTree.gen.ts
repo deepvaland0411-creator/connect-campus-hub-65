@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as DonationsRouteImport } from './routes/donations'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as JobsRouteImport } from './routes/jobs'
 import { Route as MentorshipRouteImport } from './routes/mentorship'
@@ -19,6 +20,11 @@ import { Route as AlumniAlumniIdRouteImport } from './routes/alumni.$alumniId'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DonationsRoute = DonationsRouteImport.update({
+  id: '/donations',
+  path: '/donations',
   getParentRoute: () => rootRouteImport,
 } as any)
 const EventsRoute = EventsRouteImport.update({
@@ -49,6 +55,7 @@ const AlumniAlumniIdRoute = AlumniAlumniIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/donations': typeof DonationsRoute
   '/events': typeof EventsRoute
   '/jobs': typeof JobsRoute
   '/mentorship': typeof MentorshipRoute
@@ -57,6 +64,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/donations': typeof DonationsRoute
   '/events': typeof EventsRoute
   '/jobs': typeof JobsRoute
   '/mentorship': typeof MentorshipRoute
@@ -66,6 +74,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/donations': typeof DonationsRoute
   '/events': typeof EventsRoute
   '/jobs': typeof JobsRoute
   '/mentorship': typeof MentorshipRoute
@@ -75,13 +84,26 @@ export interface FileRoutesById {
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
-    '/' | '/events' | '/jobs' | '/mentorship' | '/alumni/$alumniId' | '/alumni/'
+    | '/'
+    | '/donations'
+    | '/events'
+    | '/jobs'
+    | '/mentorship'
+    | '/alumni/$alumniId'
+    | '/alumni/'
   fileRoutesByTo: FileRoutesByTo
   to:
-    '/' | '/events' | '/jobs' | '/mentorship' | '/alumni/$alumniId' | '/alumni'
+    | '/'
+    | '/donations'
+    | '/events'
+    | '/jobs'
+    | '/mentorship'
+    | '/alumni/$alumniId'
+    | '/alumni'
   id:
     | '__root__'
     | '/'
+    | '/donations'
     | '/events'
     | '/jobs'
     | '/mentorship'
@@ -91,6 +113,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  DonationsRoute: typeof DonationsRoute
   EventsRoute: typeof EventsRoute
   JobsRoute: typeof JobsRoute
   MentorshipRoute: typeof MentorshipRoute
@@ -105,6 +128,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/donations': {
+      id: '/donations'
+      path: '/donations'
+      fullPath: '/donations'
+      preLoaderRoute: typeof DonationsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/events': {
@@ -147,6 +177,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  DonationsRoute: DonationsRoute,
   EventsRoute: EventsRoute,
   JobsRoute: JobsRoute,
   MentorshipRoute: MentorshipRoute,
