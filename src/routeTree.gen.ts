@@ -18,6 +18,7 @@ import { Route as LoginRouteImport } from './routes/login'
 import { Route as MentorshipRouteImport } from './routes/mentorship'
 import { Route as AlumniIndexRouteImport } from './routes/alumni.index'
 import { Route as AlumniAlumniIdRouteImport } from './routes/alumni.$alumniId'
+import { Route as DashboardAlumniRouteImport } from './routes/dashboard.alumni'
 import { Route as DashboardStudentRouteImport } from './routes/dashboard.student'
 
 const IndexRoute = IndexRouteImport.update({
@@ -65,6 +66,11 @@ const AlumniAlumniIdRoute = AlumniAlumniIdRouteImport.update({
   path: '/alumni/$alumniId',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DashboardAlumniRoute = DashboardAlumniRouteImport.update({
+  id: '/dashboard/alumni',
+  path: '/dashboard/alumni',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DashboardStudentRoute = DashboardStudentRouteImport.update({
   id: '/dashboard/student',
   path: '/dashboard/student',
@@ -80,6 +86,7 @@ export interface FileRoutesByFullPath {
   '/login': typeof LoginRoute
   '/mentorship': typeof MentorshipRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
+  '/dashboard/alumni': typeof DashboardAlumniRoute
   '/dashboard/student': typeof DashboardStudentRoute
   '/alumni/': typeof AlumniIndexRoute
 }
@@ -92,6 +99,7 @@ export interface FileRoutesByTo {
   '/login': typeof LoginRoute
   '/mentorship': typeof MentorshipRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
+  '/dashboard/alumni': typeof DashboardAlumniRoute
   '/dashboard/student': typeof DashboardStudentRoute
   '/alumni': typeof AlumniIndexRoute
 }
@@ -105,6 +113,7 @@ export interface FileRoutesById {
   '/login': typeof LoginRoute
   '/mentorship': typeof MentorshipRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
+  '/dashboard/alumni': typeof DashboardAlumniRoute
   '/dashboard/student': typeof DashboardStudentRoute
   '/alumni/': typeof AlumniIndexRoute
 }
@@ -119,6 +128,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/mentorship'
     | '/alumni/$alumniId'
+    | '/dashboard/alumni'
     | '/dashboard/student'
     | '/alumni/'
   fileRoutesByTo: FileRoutesByTo
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/mentorship'
     | '/alumni/$alumniId'
+    | '/dashboard/alumni'
     | '/dashboard/student'
     | '/alumni'
   id:
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/login'
     | '/mentorship'
     | '/alumni/$alumniId'
+    | '/dashboard/alumni'
     | '/dashboard/student'
     | '/alumni/'
   fileRoutesById: FileRoutesById
@@ -156,6 +168,7 @@ export interface RootRouteChildren {
   LoginRoute: typeof LoginRoute
   MentorshipRoute: typeof MentorshipRoute
   AlumniAlumniIdRoute: typeof AlumniAlumniIdRoute
+  DashboardAlumniRoute: typeof DashboardAlumniRoute
   DashboardStudentRoute: typeof DashboardStudentRoute
   AlumniIndexRoute: typeof AlumniIndexRoute
 }
@@ -225,6 +238,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AlumniAlumniIdRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dashboard/alumni': {
+      id: '/dashboard/alumni'
+      path: '/dashboard/alumni'
+      fullPath: '/dashboard/alumni'
+      preLoaderRoute: typeof DashboardAlumniRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/dashboard/student': {
       id: '/dashboard/student'
       path: '/dashboard/student'
@@ -244,6 +264,7 @@ const rootRouteChildren: RootRouteChildren = {
   LoginRoute: LoginRoute,
   MentorshipRoute: MentorshipRoute,
   AlumniAlumniIdRoute: AlumniAlumniIdRoute,
+  DashboardAlumniRoute: DashboardAlumniRoute,
   DashboardStudentRoute: DashboardStudentRoute,
   AlumniIndexRoute: AlumniIndexRoute,
 }

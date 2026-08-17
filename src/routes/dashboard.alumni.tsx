@@ -229,7 +229,7 @@ function AlumniDashboard() {
         onOpenChange={(o) => !o && setModal(null)}
         title="Edit your profile"
         description="Update how students and recruiters see you."
-        fields={["name", "role", "message"]}
+        fields={["name", "email", "message"]}
         confirmLabel="Save changes"
         successMessage="Profile updated (demo only)."
       />
@@ -238,7 +238,7 @@ function AlumniDashboard() {
         onOpenChange={(o) => !o && setModal(null)}
         title="Post a job or internship"
         description="Share an opening at your company with students and alumni."
-        fields={["role", "company", "message"]}
+        fields={["name", "email", "message"]}
         confirmLabel="Publish opening"
         successMessage="Opening submitted for review (demo only)."
       />
