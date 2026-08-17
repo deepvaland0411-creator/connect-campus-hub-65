@@ -73,7 +73,12 @@ function StudentDashboard() {
 
       <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <StatCard icon={HeartHandshake} label="Active mentorships" value="2" hint="1 pending request" />
+          <StatCard
+            icon={HeartHandshake}
+            label="Active mentorships"
+            value="2"
+            hint="1 pending request"
+          />
           <StatCard icon={Briefcase} label="Applications" value="5" hint="2 in review" />
           <StatCard icon={CalendarDays} label="Events registered" value="3" hint="Next: 28 Aug" />
           <StatCard icon={Users} label="Alumni connections" value="18" hint="+4 this month" />

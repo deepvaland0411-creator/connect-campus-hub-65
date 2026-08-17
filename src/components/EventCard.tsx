@@ -9,10 +9,7 @@ export function EventCard({ event }: { event: CollegeEvent }) {
 
   return (
     <article className="card-surface hover-lift flex flex-col overflow-hidden">
-      <div
-        className="relative flex h-40 items-end p-4"
-        style={{ backgroundImage: event.gradient }}
-      >
+      <div className="relative flex h-40 items-end p-4" style={{ backgroundImage: event.gradient }}>
         <span className="absolute right-3 top-3 rounded-full bg-white/15 px-2.5 py-1 text-xs font-semibold text-white backdrop-blur">
           {event.category}
         </span>

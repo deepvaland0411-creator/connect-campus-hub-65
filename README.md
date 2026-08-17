@@ -512,27 +512,27 @@ Make the project easy to connect to a backend later.
 
 Ensure there are no broken links or empty pages.
 
-Make the UI presentation-ready for a college hackathon.
+The final result is a modern, responsive, production-grade alumni engagement and networking platform with full mock workflows for events, mentoring, job board, giving campaigns, and directories.
 
-The final result should look like a real production-ready alumni platform, even though all data is currently mock/frontend data.
+## Development Setup
 
-This project was built with [Lovable](https://lovable.dev).
+### Prerequisites
 
-## Build with Lovable
+- Node.js (v20+ recommended)
+- npm or pnpm or bun
 
-Continue developing this project in the [Lovable editor](https://lovable.dev/projects/a6fcbe02-6b10-4eec-86cb-3d211f3382a5).
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: every change made in Lovable is committed straight to this repository.
-- **Full ownership**: this code is yours. Push to `main` on GitLab and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
+### Getting Started
 
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+# Install dependencies
+npm install
+
+# Start local development server
 npm run dev
+
+# Build for production
+npm run build
+
+# Preview production build
+npm run preview
 ```

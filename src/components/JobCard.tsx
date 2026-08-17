@@ -18,9 +18,7 @@ export function JobCard({ job }: { job: Job }) {
         </div>
         <span
           className={`rounded-full px-3 py-1 text-xs font-semibold ${
-            job.type === "Internship"
-              ? "bg-teal/15 text-foreground"
-              : "bg-primary/10 text-primary"
+            job.type === "Internship" ? "bg-teal/15 text-foreground" : "bg-primary/10 text-primary"
           }`}
         >
           {job.type}
@@ -44,7 +42,10 @@ export function JobCard({ job }: { job: Job }) {
 
       <div className="mt-4 flex flex-wrap gap-1.5">
         {job.skills.map((s) => (
-          <span key={s} className="rounded-md bg-secondary px-2 py-1 text-xs text-secondary-foreground">
+          <span
+            key={s}
+            className="rounded-md bg-secondary px-2 py-1 text-xs text-secondary-foreground"
+          >
             {s}
           </span>
         ))}

@@ -63,13 +63,32 @@ export const alumni: Alumni[] = [
     about:
       "Backend engineer with a decade of experience building large-scale infrastructure. Passionate about mentoring students breaking into systems engineering.",
     education: [
-      { degree: "B.Tech, Computer Science", school: "Sunrise Institute of Technology", years: "2012 - 2016" },
+      {
+        degree: "B.Tech, Computer Science",
+        school: "Sunrise Institute of Technology",
+        years: "2012 - 2016",
+      },
       { degree: "M.S., Distributed Computing", school: "IISc Bengaluru", years: "2016 - 2018" },
     ],
     timeline: [
-      { year: "2022 - Present", role: "Senior Software Engineer", company: "Google", detail: "Leads a 6-person platform reliability pod." },
-      { year: "2018 - 2022", role: "Software Engineer", company: "Flipkart", detail: "Scaled order services to 2M req/min." },
-      { year: "2016 - 2018", role: "Research Assistant", company: "IISc", detail: "Consensus protocols research." },
+      {
+        year: "2022 - Present",
+        role: "Senior Software Engineer",
+        company: "Google",
+        detail: "Leads a 6-person platform reliability pod.",
+      },
+      {
+        year: "2018 - 2022",
+        role: "Software Engineer",
+        company: "Flipkart",
+        detail: "Scaled order services to 2M req/min.",
+      },
+      {
+        year: "2016 - 2018",
+        role: "Research Assistant",
+        company: "IISc",
+        detail: "Consensus protocols research.",
+      },
     ],
     mentor: true,
     expertise: ["Software Development", "AI/ML"],
@@ -90,10 +109,22 @@ export const alumni: Alumni[] = [
     skills: ["Go-to-Market", "Brand Strategy", "Analytics", "Storytelling"],
     about:
       "Marketing leader who grew two SaaS products from launch to eight figures in ARR. Loves helping students craft their personal brand.",
-    education: [{ degree: "BBA, Marketing", school: "Sunrise Institute of Technology", years: "2010 - 2014" }],
+    education: [
+      { degree: "BBA, Marketing", school: "Sunrise Institute of Technology", years: "2010 - 2014" },
+    ],
     timeline: [
-      { year: "2021 - Present", role: "Director, Product Marketing", company: "HubSpot", detail: "Owns EMEA GTM." },
-      { year: "2017 - 2021", role: "Marketing Manager", company: "Zoho", detail: "Built the SMB campaign engine." },
+      {
+        year: "2021 - Present",
+        role: "Director, Product Marketing",
+        company: "HubSpot",
+        detail: "Owns EMEA GTM.",
+      },
+      {
+        year: "2017 - 2021",
+        role: "Marketing Manager",
+        company: "Zoho",
+        detail: "Built the SMB campaign engine.",
+      },
     ],
     mentor: true,
     expertise: ["Marketing", "Entrepreneurship"],
@@ -113,10 +144,26 @@ export const alumni: Alumni[] = [
     industry: "Technology",
     skills: ["PyTorch", "LLMs", "MLOps", "Python"],
     about: "Works on model evaluation tooling. Previously built recommendation systems for retail.",
-    education: [{ degree: "B.Tech, Computer Science", school: "Sunrise Institute of Technology", years: "2014 - 2018" }],
+    education: [
+      {
+        degree: "B.Tech, Computer Science",
+        school: "Sunrise Institute of Technology",
+        years: "2014 - 2018",
+      },
+    ],
     timeline: [
-      { year: "2023 - Present", role: "ML Engineer", company: "OpenAI", detail: "Evaluation infrastructure." },
-      { year: "2019 - 2023", role: "Data Scientist", company: "Amazon", detail: "Personalization models." },
+      {
+        year: "2023 - Present",
+        role: "ML Engineer",
+        company: "OpenAI",
+        detail: "Evaluation infrastructure.",
+      },
+      {
+        year: "2019 - 2023",
+        role: "Data Scientist",
+        company: "Amazon",
+        detail: "Personalization models.",
+      },
     ],
     mentor: true,
     expertise: ["AI/ML", "Data Science"],
@@ -136,10 +183,26 @@ export const alumni: Alumni[] = [
     industry: "Technology",
     skills: ["VLSI", "RTL Design", "Verilog", "Low-power SoC"],
     about: "Chip architect focused on low-power mobile SoCs, with 6 patents filed.",
-    education: [{ degree: "B.Tech, Electronics", school: "Sunrise Institute of Technology", years: "2008 - 2012" }],
+    education: [
+      {
+        degree: "B.Tech, Electronics",
+        school: "Sunrise Institute of Technology",
+        years: "2008 - 2012",
+      },
+    ],
     timeline: [
-      { year: "2020 - Present", role: "Hardware Architect", company: "Qualcomm", detail: "Leads power architecture." },
-      { year: "2012 - 2020", role: "Design Engineer", company: "Intel", detail: "Mobile SoC design." },
+      {
+        year: "2020 - Present",
+        role: "Hardware Architect",
+        company: "Qualcomm",
+        detail: "Leads power architecture.",
+      },
+      {
+        year: "2012 - 2020",
+        role: "Design Engineer",
+        company: "Intel",
+        detail: "Mobile SoC design.",
+      },
     ],
     mentor: false,
     expertise: ["Software Development"],
@@ -159,10 +222,22 @@ export const alumni: Alumni[] = [
     industry: "Finance",
     skills: ["Valuation", "M&A", "Risk Modelling", "Excel"],
     about: "Investment professional covering technology deals across EMEA.",
-    education: [{ degree: "BBA, Finance", school: "Sunrise Institute of Technology", years: "2006 - 2010" }],
+    education: [
+      { degree: "BBA, Finance", school: "Sunrise Institute of Technology", years: "2006 - 2010" },
+    ],
     timeline: [
-      { year: "2019 - Present", role: "VP, Investments", company: "Goldman Sachs", detail: "Tech coverage, EMEA." },
-      { year: "2013 - 2019", role: "Associate", company: "Morgan Stanley", detail: "M&A execution." },
+      {
+        year: "2019 - Present",
+        role: "VP, Investments",
+        company: "Goldman Sachs",
+        detail: "Tech coverage, EMEA.",
+      },
+      {
+        year: "2013 - 2019",
+        role: "Associate",
+        company: "Morgan Stanley",
+        detail: "M&A execution.",
+      },
     ],
     mentor: true,
     expertise: ["Finance"],
@@ -182,10 +257,26 @@ export const alumni: Alumni[] = [
     industry: "Healthcare",
     skills: ["R", "Biostatistics", "Clinical Trials", "SQL"],
     about: "Turns messy trial data into decisions that reach patients faster.",
-    education: [{ degree: "B.Tech, Biotechnology", school: "Sunrise Institute of Technology", years: "2015 - 2019" }],
+    education: [
+      {
+        degree: "B.Tech, Biotechnology",
+        school: "Sunrise Institute of Technology",
+        years: "2015 - 2019",
+      },
+    ],
     timeline: [
-      { year: "2022 - Present", role: "Clinical Data Scientist", company: "Novartis", detail: "Phase III oncology trials." },
-      { year: "2019 - 2022", role: "Research Analyst", company: "Biocon", detail: "Bioinformatics pipelines." },
+      {
+        year: "2022 - Present",
+        role: "Clinical Data Scientist",
+        company: "Novartis",
+        detail: "Phase III oncology trials.",
+      },
+      {
+        year: "2019 - 2022",
+        role: "Research Analyst",
+        company: "Biocon",
+        detail: "Bioinformatics pipelines.",
+      },
     ],
     mentor: true,
     expertise: ["Data Science"],
@@ -205,10 +296,26 @@ export const alumni: Alumni[] = [
     industry: "Manufacturing",
     skills: ["Lean Manufacturing", "Robotics", "CAD", "Six Sigma"],
     about: "Runs a body-shop automation line and coaches new engineers on the floor.",
-    education: [{ degree: "B.Tech, Mechanical", school: "Sunrise Institute of Technology", years: "2011 - 2015" }],
+    education: [
+      {
+        degree: "B.Tech, Mechanical",
+        school: "Sunrise Institute of Technology",
+        years: "2011 - 2015",
+      },
+    ],
     timeline: [
-      { year: "2021 - Present", role: "Manufacturing Lead", company: "Tesla", detail: "Gigafactory Berlin." },
-      { year: "2015 - 2021", role: "Process Engineer", company: "Bosch", detail: "Assembly optimisation." },
+      {
+        year: "2021 - Present",
+        role: "Manufacturing Lead",
+        company: "Tesla",
+        detail: "Gigafactory Berlin.",
+      },
+      {
+        year: "2015 - 2021",
+        role: "Process Engineer",
+        company: "Bosch",
+        detail: "Assembly optimisation.",
+      },
     ],
     mentor: false,
     expertise: ["Entrepreneurship"],
@@ -227,11 +334,28 @@ export const alumni: Alumni[] = [
     location: "Pune, India",
     industry: "Technology",
     skills: ["Product", "Fundraising", "Hiring", "Growth"],
-    about: "Bootstrapped a developer-tools startup to 40 people. Angel investor in campus startups.",
-    education: [{ degree: "B.Tech, Computer Science", school: "Sunrise Institute of Technology", years: "2013 - 2017" }],
+    about:
+      "Bootstrapped a developer-tools startup to 40 people. Angel investor in campus startups.",
+    education: [
+      {
+        degree: "B.Tech, Computer Science",
+        school: "Sunrise Institute of Technology",
+        years: "2013 - 2017",
+      },
+    ],
     timeline: [
-      { year: "2020 - Present", role: "Founder & CEO", company: "Tessellate Labs", detail: "Series A, 40 people." },
-      { year: "2017 - 2020", role: "Product Manager", company: "Atlassian", detail: "Developer experience." },
+      {
+        year: "2020 - Present",
+        role: "Founder & CEO",
+        company: "Tessellate Labs",
+        detail: "Series A, 40 people.",
+      },
+      {
+        year: "2017 - 2020",
+        role: "Product Manager",
+        company: "Atlassian",
+        detail: "Developer experience.",
+      },
     ],
     mentor: true,
     expertise: ["Entrepreneurship", "Software Development"],
@@ -251,10 +375,22 @@ export const alumni: Alumni[] = [
     industry: "Consulting",
     skills: ["Infrastructure", "BIM", "Project Finance", "Contracts"],
     about: "Delivers large transit infrastructure across South-East Asia.",
-    education: [{ degree: "B.Tech, Civil", school: "Sunrise Institute of Technology", years: "2009 - 2013" }],
+    education: [
+      { degree: "B.Tech, Civil", school: "Sunrise Institute of Technology", years: "2009 - 2013" },
+    ],
     timeline: [
-      { year: "2022 - Present", role: "Project Director", company: "AECOM", detail: "Metro line expansion." },
-      { year: "2016 - 2022", role: "Senior Engineer", company: "Arup", detail: "Structural design." },
+      {
+        year: "2022 - Present",
+        role: "Project Director",
+        company: "AECOM",
+        detail: "Metro line expansion.",
+      },
+      {
+        year: "2016 - 2022",
+        role: "Senior Engineer",
+        company: "Arup",
+        detail: "Structural design.",
+      },
     ],
     mentor: false,
     expertise: ["Entrepreneurship"],
@@ -274,10 +410,26 @@ export const alumni: Alumni[] = [
     industry: "Technology",
     skills: ["UX Research", "Design Systems", "Prototyping", "Figma"],
     about: "Designs collaborative editing surfaces. Runs free portfolio reviews for students.",
-    education: [{ degree: "B.Tech, Computer Science", school: "Sunrise Institute of Technology", years: "2016 - 2020" }],
+    education: [
+      {
+        degree: "B.Tech, Computer Science",
+        school: "Sunrise Institute of Technology",
+        years: "2016 - 2020",
+      },
+    ],
     timeline: [
-      { year: "2023 - Present", role: "Product Designer", company: "Figma", detail: "Editor experience." },
-      { year: "2020 - 2023", role: "UI Designer", company: "Swiggy", detail: "Consumer app redesign." },
+      {
+        year: "2023 - Present",
+        role: "Product Designer",
+        company: "Figma",
+        detail: "Editor experience.",
+      },
+      {
+        year: "2020 - 2023",
+        role: "UI Designer",
+        company: "Swiggy",
+        detail: "Consumer app redesign.",
+      },
     ],
     mentor: true,
     expertise: ["Software Development", "Marketing"],
@@ -297,10 +449,26 @@ export const alumni: Alumni[] = [
     industry: "Manufacturing",
     skills: ["Embedded C", "IoT", "Team Leadership", "Agile"],
     about: "Leads an industrial IoT firmware group of 25 engineers.",
-    education: [{ degree: "B.Tech, Electronics", school: "Sunrise Institute of Technology", years: "2007 - 2011" }],
+    education: [
+      {
+        degree: "B.Tech, Electronics",
+        school: "Sunrise Institute of Technology",
+        years: "2007 - 2011",
+      },
+    ],
     timeline: [
-      { year: "2019 - Present", role: "Engineering Manager", company: "Siemens", detail: "Industrial IoT." },
-      { year: "2011 - 2019", role: "Firmware Engineer", company: "Honeywell", detail: "Sensor platforms." },
+      {
+        year: "2019 - Present",
+        role: "Engineering Manager",
+        company: "Siemens",
+        detail: "Industrial IoT.",
+      },
+      {
+        year: "2011 - 2019",
+        role: "Firmware Engineer",
+        company: "Honeywell",
+        detail: "Sensor platforms.",
+      },
     ],
     mentor: true,
     expertise: ["Software Development"],
@@ -320,9 +488,16 @@ export const alumni: Alumni[] = [
     industry: "Consulting",
     skills: ["Market Entry", "Financial Modelling", "Operations", "Storytelling"],
     about: "Advises retail and consumer clients on growth strategy. Campus recruiting lead.",
-    education: [{ degree: "BBA, Strategy", school: "Sunrise Institute of Technology", years: "2017 - 2021" }],
+    education: [
+      { degree: "BBA, Strategy", school: "Sunrise Institute of Technology", years: "2017 - 2021" },
+    ],
     timeline: [
-      { year: "2021 - Present", role: "Strategy Consultant", company: "McKinsey & Company", detail: "Consumer practice." },
+      {
+        year: "2021 - Present",
+        role: "Strategy Consultant",
+        company: "McKinsey & Company",
+        detail: "Consumer practice.",
+      },
     ],
     mentor: true,
     expertise: ["Finance", "Marketing"],
@@ -357,7 +532,8 @@ export const events: CollegeEvent[] = [
     displayDate: "19 Sep 2026",
     time: "10:00 AM - 8:00 PM",
     location: "Main Campus Quadrangle",
-    description: "A full day of reunions, campus tours, faculty talks and an evening concert on the lawns.",
+    description:
+      "A full day of reunions, campus tours, faculty talks and an evening concert on the lawns.",
     attendees: 842,
     category: "Reunion",
     status: "upcoming",
@@ -370,7 +546,8 @@ export const events: CollegeEvent[] = [
     displayDate: "04 Oct 2026",
     time: "9:30 AM - 5:00 PM",
     location: "Innovation Centre, Block C",
-    description: "Talks from alumni building at Google, OpenAI and Figma, plus a live hiring lounge.",
+    description:
+      "Talks from alumni building at Google, OpenAI and Figma, plus a live hiring lounge.",
     attendees: 465,
     category: "Conference",
     status: "upcoming",
@@ -606,11 +783,31 @@ export const campaigns: Campaign[] = [
 ];
 
 export const recentDonors = [
-  { name: "Vikram Rao ’10", amount: 250000, campaign: "Merit Scholarship Fund", when: "2 hours ago" },
-  { name: "Meera Iyer ’17", amount: 100000, campaign: "AI & Robotics Innovation Lab", when: "Yesterday" },
-  { name: "Anonymous Alum", amount: 50000, campaign: "Central Library Renovation", when: "2 days ago" },
+  {
+    name: "Vikram Rao ’10",
+    amount: 250000,
+    campaign: "Merit Scholarship Fund",
+    when: "2 hours ago",
+  },
+  {
+    name: "Meera Iyer ’17",
+    amount: 100000,
+    campaign: "AI & Robotics Innovation Lab",
+    when: "Yesterday",
+  },
+  {
+    name: "Anonymous Alum",
+    amount: 50000,
+    campaign: "Central Library Renovation",
+    when: "2 days ago",
+  },
   { name: "Priya Nair ’14", amount: 75000, campaign: "Merit Scholarship Fund", when: "3 days ago" },
-  { name: "Arjun Patel ’11", amount: 40000, campaign: "Sports Complex Upgrade", when: "5 days ago" },
+  {
+    name: "Arjun Patel ’11",
+    amount: 40000,
+    campaign: "Sports Complex Upgrade",
+    when: "5 days ago",
+  },
 ];
 
 export const successStories = [
@@ -639,16 +836,48 @@ export const successStories = [
 
 export const notifications = [
   { id: "n1", text: "Aarav Mehta accepted your mentorship request.", when: "10 min ago" },
-  { id: "n2", text: "New internship posted: Machine Learning Intern at OpenAI.", when: "2 hours ago" },
+  {
+    id: "n2",
+    text: "New internship posted: Machine Learning Intern at OpenAI.",
+    when: "2 hours ago",
+  },
   { id: "n3", text: "Registration opens for the Winter Career Fair.", when: "Yesterday" },
-  { id: "n4", text: "Priya Nair shared a resource: GTM playbook for students.", when: "2 days ago" },
+  {
+    id: "n4",
+    text: "Priya Nair shared a resource: GTM playbook for students.",
+    when: "2 days ago",
+  },
 ];
 
 export const mentorshipRequests = [
-  { id: "m1", student: "Kabir Sinha", year: "3rd Year, Computer Science", topic: "System design interviews", status: "Pending" },
-  { id: "m2", student: "Ishita Verma", year: "4th Year, Biotechnology", topic: "Research to industry transition", status: "Pending" },
-  { id: "m3", student: "Rahul Menon", year: "2nd Year, Electronics", topic: "Embedded systems roadmap", status: "Accepted" },
-  { id: "m4", student: "Tanvi Joshi", year: "4th Year, BBA", topic: "Consulting case prep", status: "Accepted" },
+  {
+    id: "m1",
+    student: "Kabir Sinha",
+    year: "3rd Year, Computer Science",
+    topic: "System design interviews",
+    status: "Pending",
+  },
+  {
+    id: "m2",
+    student: "Ishita Verma",
+    year: "4th Year, Biotechnology",
+    topic: "Research to industry transition",
+    status: "Pending",
+  },
+  {
+    id: "m3",
+    student: "Rahul Menon",
+    year: "2nd Year, Electronics",
+    topic: "Embedded systems roadmap",
+    status: "Accepted",
+  },
+  {
+    id: "m4",
+    student: "Tanvi Joshi",
+    year: "4th Year, BBA",
+    topic: "Consulting case prep",
+    status: "Accepted",
+  },
 ];
 
 export const alumniByYear = [
@@ -692,11 +921,41 @@ export const engagementTrend = [
 ];
 
 export const recentRegistrations = [
-  { name: "Kavya Reddy", year: 2025, department: "Computer Science", joined: "17 Aug 2026", status: "Verified" },
-  { name: "Imran Shaikh", year: 2024, department: "Mechanical", joined: "16 Aug 2026", status: "Pending" },
-  { name: "Sneha Kulkarni", year: 2023, department: "Biotechnology", joined: "15 Aug 2026", status: "Verified" },
-  { name: "Aditya Bose", year: 2025, department: "Electronics", joined: "14 Aug 2026", status: "Verified" },
-  { name: "Farah Ahmed", year: 2022, department: "Business Administration", joined: "13 Aug 2026", status: "Pending" },
+  {
+    name: "Kavya Reddy",
+    year: 2025,
+    department: "Computer Science",
+    joined: "17 Aug 2026",
+    status: "Verified",
+  },
+  {
+    name: "Imran Shaikh",
+    year: 2024,
+    department: "Mechanical",
+    joined: "16 Aug 2026",
+    status: "Pending",
+  },
+  {
+    name: "Sneha Kulkarni",
+    year: 2023,
+    department: "Biotechnology",
+    joined: "15 Aug 2026",
+    status: "Verified",
+  },
+  {
+    name: "Aditya Bose",
+    year: 2025,
+    department: "Electronics",
+    joined: "14 Aug 2026",
+    status: "Verified",
+  },
+  {
+    name: "Farah Ahmed",
+    year: 2022,
+    department: "Business Administration",
+    joined: "13 Aug 2026",
+    status: "Pending",
+  },
 ];
 
 export const inr = (n: number) => `₹${n.toLocaleString("en-IN")}`;

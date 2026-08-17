@@ -80,9 +80,24 @@ function AdminDashboard() {
 
       <div className="mt-6 grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
         <StatCard icon={Users} label="Registered alumni" value="5,460" hint="+184 this month" />
-        <StatCard icon={CalendarDays} label="Events this year" value={String(events.length * 4)} hint="82% attendance" />
-        <StatCard icon={Briefcase} label="Open postings" value={String(jobs.length)} hint="41 referrals made" />
-        <StatCard icon={HandCoins} label="Funds raised" value={inr(totalRaised)} hint={`${campaigns.length} active campaigns`} />
+        <StatCard
+          icon={CalendarDays}
+          label="Events this year"
+          value={String(events.length * 4)}
+          hint="82% attendance"
+        />
+        <StatCard
+          icon={Briefcase}
+          label="Open postings"
+          value={String(jobs.length)}
+          hint="41 referrals made"
+        />
+        <StatCard
+          icon={HandCoins}
+          label="Funds raised"
+          value={inr(totalRaised)}
+          hint={`${campaigns.length} active campaigns`}
+        />
       </div>
 
       <div className="mt-8 grid gap-6 xl:grid-cols-2">
@@ -111,8 +126,20 @@ function AdminDashboard() {
                 <YAxis stroke="var(--muted-foreground)" fontSize={12} />
                 <Tooltip {...chartTooltip} />
                 <Legend wrapperStyle={{ fontSize: 12 }} />
-                <Line type="monotone" dataKey="logins" stroke="var(--chart-1)" strokeWidth={2.5} dot={false} />
-                <Line type="monotone" dataKey="events" stroke="var(--chart-2)" strokeWidth={2.5} dot={false} />
+                <Line
+                  type="monotone"
+                  dataKey="logins"
+                  stroke="var(--chart-1)"
+                  strokeWidth={2.5}
+                  dot={false}
+                />
+                <Line
+                  type="monotone"
+                  dataKey="events"
+                  stroke="var(--chart-2)"
+                  strokeWidth={2.5}
+                  dot={false}
+                />
               </LineChart>
             </ResponsiveContainer>
           </div>
@@ -214,7 +241,10 @@ function AdminDashboard() {
                     <span className="text-muted-foreground">{pct}%</span>
                   </div>
                   <div className="mt-2 h-2 overflow-hidden rounded-full bg-muted">
-                    <div className="h-full rounded-full bg-gold-gradient" style={{ width: `${pct}%` }} />
+                    <div
+                      className="h-full rounded-full bg-gold-gradient"
+                      style={{ width: `${pct}%` }}
+                    />
                   </div>
                   <p className="mt-1 text-xs text-muted-foreground">
                     {inr(c.raised)} of {inr(c.goal)} · {c.donors} donors

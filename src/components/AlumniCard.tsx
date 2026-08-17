@@ -41,7 +41,10 @@ export function AlumniCard({ person }: { person: Alumni }) {
 
       <div className="mt-4 flex flex-wrap gap-1.5">
         {person.skills.slice(0, 3).map((s) => (
-          <span key={s} className="rounded-md bg-secondary px-2 py-1 text-xs text-secondary-foreground">
+          <span
+            key={s}
+            className="rounded-md bg-secondary px-2 py-1 text-xs text-secondary-foreground"
+          >
             {s}
           </span>
         ))}

@@ -30,7 +30,10 @@ export function MentorCard({ mentor }: { mentor: Alumni }) {
 
       <div className="mt-4 flex flex-wrap gap-1.5">
         {mentor.expertise.map((e) => (
-          <span key={e} className="rounded-md bg-primary/8 px-2 py-1 text-xs font-medium text-primary">
+          <span
+            key={e}
+            className="rounded-md bg-primary/8 px-2 py-1 text-xs font-medium text-primary"
+          >
             {e}
           </span>
         ))}

@@ -84,8 +84,8 @@ export function Footer() {
           <h4 className="text-sm font-semibold uppercase tracking-wider text-gold">Contact</h4>
           <ul className="mt-4 space-y-3 text-sm text-primary-foreground/75">
             <li className="flex gap-2.5">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0" /> Sunrise Institute of Technology,
-              Pune 411045
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0" /> Sunrise Institute of Technology, Pune
+              411045
             </li>
             <li className="flex gap-2.5">
               <Mail className="h-4 w-4 shrink-0" /> alumni@sunrise.edu

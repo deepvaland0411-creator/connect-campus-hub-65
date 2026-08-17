@@ -42,9 +42,23 @@ function DonationsPage() {
 
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6">
         <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-          <StatCard icon={HandCoins} label="Total raised" value={inr(totalRaised)} hint="This academic year" />
-          <StatCard icon={Users} label="Donors" value={totalDonors.toLocaleString("en-IN")} hint="Alumni & friends" />
-          <StatCard icon={HeartHandshake} label="Active campaigns" value={String(campaigns.length)} />
+          <StatCard
+            icon={HandCoins}
+            label="Total raised"
+            value={inr(totalRaised)}
+            hint="This academic year"
+          />
+          <StatCard
+            icon={Users}
+            label="Donors"
+            value={totalDonors.toLocaleString("en-IN")}
+            hint="Alumni & friends"
+          />
+          <StatCard
+            icon={HeartHandshake}
+            label="Active campaigns"
+            value={String(campaigns.length)}
+          />
           <StatCard icon={TrendingUp} label="Scholarships funded" value="132" hint="Since 2019" />
         </div>
 
@@ -66,7 +80,9 @@ function DonationsPage() {
                     </div>
                     <Progress value={pct} className="mt-2 h-2.5" />
                     <div className="mt-2 flex justify-between text-xs text-muted-foreground">
-                      <span>{pct}% funded · {c.donors} donors</span>
+                      <span>
+                        {pct}% funded · {c.donors} donors
+                      </span>
                       <span>Closes {c.deadline}</span>
                     </div>
                   </div>
@@ -84,7 +100,10 @@ function DonationsPage() {
           <h2 className="text-xl font-bold">Recent donors</h2>
           <ul className="mt-5 divide-y divide-border">
             {recentDonors.map((d) => (
-              <li key={`${d.name}-${d.when}`} className="flex flex-wrap items-center justify-between gap-2 py-3.5">
+              <li
+                key={`${d.name}-${d.when}`}
+                className="flex flex-wrap items-center justify-between gap-2 py-3.5"
+              >
                 <div>
                   <p className="text-sm font-semibold">{d.name}</p>
                   <p className="text-xs text-muted-foreground">
@@ -105,7 +124,9 @@ function DonationsPage() {
         description="Choose an amount. This demo does not process real payments."
         fields={["name", "email", "amount"]}
         confirmLabel="Confirm Donation"
-        successMessage={active ? `Thank you! Your gift to ${active.title} is recorded.` : "Thank you!"}
+        successMessage={
+          active ? `Thank you! Your gift to ${active.title} is recorded.` : "Thank you!"
+        }
       />
     </SiteLayout>
   );

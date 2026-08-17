@@ -1,12 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import {
-  Briefcase,
-  CalendarDays,
-  HandCoins,
-  HeartHandshake,
-  Pencil,
-  Users,
-} from "lucide-react";
+import { Briefcase, CalendarDays, HandCoins, HeartHandshake, Pencil, Users } from "lucide-react";
 import { useState } from "react";
 import { SiteLayout } from "@/components/SiteLayout";
 import { Button } from "@/components/ui/button";
@@ -75,7 +68,12 @@ function AlumniDashboard() {
           <StatCard icon={HeartHandshake} label="Students mentored" value="14" hint="2 active" />
           <StatCard icon={Briefcase} label="Referrals given" value="9" hint="3 hired" />
           <StatCard icon={CalendarDays} label="Events attended" value="7" />
-          <StatCard icon={HandCoins} label="Lifetime giving" value={inr(185000)} hint="Across 4 campaigns" />
+          <StatCard
+            icon={HandCoins}
+            label="Lifetime giving"
+            value={inr(185000)}
+            hint="Across 4 campaigns"
+          />
         </div>
 
         <div className="mt-12 grid gap-10 lg:grid-cols-[2fr_1fr]">
@@ -127,7 +125,11 @@ function AlumniDashboard() {
                       </Button>
                     </div>
                   ) : (
-                    <Button size="sm" variant="outline" onClick={() => toast.info("Chat is not part of this demo")}>
+                    <Button
+                      size="sm"
+                      variant="outline"
+                      onClick={() => toast.info("Chat is not part of this demo")}
+                    >
                       Message
                     </Button>
                   )}

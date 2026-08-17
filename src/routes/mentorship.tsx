@@ -53,7 +53,8 @@ function MentorshipPage() {
       (a) =>
         a.mentor &&
         (area === "All" || a.expertise.includes(area)) &&
-        (!q || `${a.name} ${a.company} ${a.role} ${a.expertise.join(" ")}`.toLowerCase().includes(q)),
+        (!q ||
+          `${a.name} ${a.company} ${a.role} ${a.expertise.join(" ")}`.toLowerCase().includes(q)),
     );
   }, [query, area]);
 

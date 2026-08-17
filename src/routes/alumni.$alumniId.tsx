@@ -26,7 +26,10 @@ export const Route = createFileRoute("/alumni/$alumniId")({
   head: ({ loaderData }) => {
     if (!loaderData) {
       return {
-        meta: [{ title: "Profile unavailable — AlumniConnect" }, { name: "robots", content: "noindex" }],
+        meta: [
+          { title: "Profile unavailable — AlumniConnect" },
+          { name: "robots", content: "noindex" },
+        ],
       };
     }
     const p = loaderData.person;
