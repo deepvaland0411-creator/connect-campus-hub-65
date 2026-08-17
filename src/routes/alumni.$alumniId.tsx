@@ -42,7 +42,7 @@ export const Route = createFileRoute("/alumni/$alumniId")({
     };
   },
   notFoundComponent: ProfileNotFound,
-  component: AlumniProfile;
+  component: AlumniProfile,
 });
 
 function ProfileNotFound() {
