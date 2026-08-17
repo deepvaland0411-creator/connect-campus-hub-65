@@ -14,6 +14,7 @@ import { Route as AboutRouteImport } from './routes/about'
 import { Route as DonationsRouteImport } from './routes/donations'
 import { Route as EventsRouteImport } from './routes/events'
 import { Route as JobsRouteImport } from './routes/jobs'
+import { Route as LoginRouteImport } from './routes/login'
 import { Route as MentorshipRouteImport } from './routes/mentorship'
 import { Route as AlumniIndexRouteImport } from './routes/alumni.index'
 import { Route as AlumniAlumniIdRouteImport } from './routes/alumni.$alumniId'
@@ -43,6 +44,11 @@ const JobsRoute = JobsRouteImport.update({
   path: '/jobs',
   getParentRoute: () => rootRouteImport,
 } as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const MentorshipRoute = MentorshipRouteImport.update({
   id: '/mentorship',
   path: '/mentorship',
@@ -65,6 +71,7 @@ export interface FileRoutesByFullPath {
   '/donations': typeof DonationsRoute
   '/events': typeof EventsRoute
   '/jobs': typeof JobsRoute
+  '/login': typeof LoginRoute
   '/mentorship': typeof MentorshipRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
   '/alumni/': typeof AlumniIndexRoute
@@ -75,6 +82,7 @@ export interface FileRoutesByTo {
   '/donations': typeof DonationsRoute
   '/events': typeof EventsRoute
   '/jobs': typeof JobsRoute
+  '/login': typeof LoginRoute
   '/mentorship': typeof MentorshipRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
   '/alumni': typeof AlumniIndexRoute
@@ -86,6 +94,7 @@ export interface FileRoutesById {
   '/donations': typeof DonationsRoute
   '/events': typeof EventsRoute
   '/jobs': typeof JobsRoute
+  '/login': typeof LoginRoute
   '/mentorship': typeof MentorshipRoute
   '/alumni/$alumniId': typeof AlumniAlumniIdRoute
   '/alumni/': typeof AlumniIndexRoute
@@ -98,6 +107,7 @@ export interface FileRouteTypes {
     | '/donations'
     | '/events'
     | '/jobs'
+    | '/login'
     | '/mentorship'
     | '/alumni/$alumniId'
     | '/alumni/'
@@ -108,6 +118,7 @@ export interface FileRouteTypes {
     | '/donations'
     | '/events'
     | '/jobs'
+    | '/login'
     | '/mentorship'
     | '/alumni/$alumniId'
     | '/alumni'
@@ -118,6 +129,7 @@ export interface FileRouteTypes {
     | '/donations'
     | '/events'
     | '/jobs'
+    | '/login'
     | '/mentorship'
     | '/alumni/$alumniId'
     | '/alumni/'
@@ -129,6 +141,7 @@ export interface RootRouteChildren {
   DonationsRoute: typeof DonationsRoute
   EventsRoute: typeof EventsRoute
   JobsRoute: typeof JobsRoute
+  LoginRoute: typeof LoginRoute
   MentorshipRoute: typeof MentorshipRoute
   AlumniAlumniIdRoute: typeof AlumniAlumniIdRoute
   AlumniIndexRoute: typeof AlumniIndexRoute
@@ -171,6 +184,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JobsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/mentorship': {
       id: '/mentorship'
       path: '/mentorship'
@@ -201,6 +221,7 @@ const rootRouteChildren: RootRouteChildren = {
   DonationsRoute: DonationsRoute,
   EventsRoute: EventsRoute,
   JobsRoute: JobsRoute,
+  LoginRoute: LoginRoute,
   MentorshipRoute: MentorshipRoute,
   AlumniAlumniIdRoute: AlumniAlumniIdRoute,
   AlumniIndexRoute: AlumniIndexRoute,

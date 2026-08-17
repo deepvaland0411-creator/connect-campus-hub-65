@@ -48,7 +48,7 @@ const roles = [
 ];
 
 function LoginPage() {
-  const [role, setRole] = useState(roles[0]);
+  const [role, setRole] = useState(roles[0]!);
   const navigate = useNavigate();
 
   return (
