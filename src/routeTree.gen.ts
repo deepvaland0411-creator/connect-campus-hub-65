@@ -10,33 +10,180 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as DonationsRouteImport } from './routes/donations'
+import { Route as EventsRouteImport } from './routes/events'
+import { Route as JobsRouteImport } from './routes/jobs'
+import { Route as LoginRouteImport } from './routes/login'
+import { Route as MentorshipRouteImport } from './routes/mentorship'
+import { Route as AlumniIndexRouteImport } from './routes/alumni.index'
+import { Route as AlumniAlumniIdRouteImport } from './routes/alumni.$alumniId'
+import { Route as DashboardAlumniRouteImport } from './routes/dashboard.alumni'
+import { Route as DashboardStudentRouteImport } from './routes/dashboard.student'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AboutRoute = AboutRouteImport.update({
+  id: '/about',
+  path: '/about',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DonationsRoute = DonationsRouteImport.update({
+  id: '/donations',
+  path: '/donations',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const EventsRoute = EventsRouteImport.update({
+  id: '/events',
+  path: '/events',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const JobsRoute = JobsRouteImport.update({
+  id: '/jobs',
+  path: '/jobs',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LoginRoute = LoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MentorshipRoute = MentorshipRouteImport.update({
+  id: '/mentorship',
+  path: '/mentorship',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlumniIndexRoute = AlumniIndexRouteImport.update({
+  id: '/alumni/',
+  path: '/alumni/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AlumniAlumniIdRoute = AlumniAlumniIdRouteImport.update({
+  id: '/alumni/$alumniId',
+  path: '/alumni/$alumniId',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardAlumniRoute = DashboardAlumniRouteImport.update({
+  id: '/dashboard/alumni',
+  path: '/dashboard/alumni',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DashboardStudentRoute = DashboardStudentRouteImport.update({
+  id: '/dashboard/student',
+  path: '/dashboard/student',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/donations': typeof DonationsRoute
+  '/events': typeof EventsRoute
+  '/jobs': typeof JobsRoute
+  '/login': typeof LoginRoute
+  '/mentorship': typeof MentorshipRoute
+  '/alumni/$alumniId': typeof AlumniAlumniIdRoute
+  '/dashboard/alumni': typeof DashboardAlumniRoute
+  '/dashboard/student': typeof DashboardStudentRoute
+  '/alumni/': typeof AlumniIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/donations': typeof DonationsRoute
+  '/events': typeof EventsRoute
+  '/jobs': typeof JobsRoute
+  '/login': typeof LoginRoute
+  '/mentorship': typeof MentorshipRoute
+  '/alumni/$alumniId': typeof AlumniAlumniIdRoute
+  '/dashboard/alumni': typeof DashboardAlumniRoute
+  '/dashboard/student': typeof DashboardStudentRoute
+  '/alumni': typeof AlumniIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/about': typeof AboutRoute
+  '/admin': typeof AdminRoute
+  '/donations': typeof DonationsRoute
+  '/events': typeof EventsRoute
+  '/jobs': typeof JobsRoute
+  '/login': typeof LoginRoute
+  '/mentorship': typeof MentorshipRoute
+  '/alumni/$alumniId': typeof AlumniAlumniIdRoute
+  '/dashboard/alumni': typeof DashboardAlumniRoute
+  '/dashboard/student': typeof DashboardStudentRoute
+  '/alumni/': typeof AlumniIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/donations'
+    | '/events'
+    | '/jobs'
+    | '/login'
+    | '/mentorship'
+    | '/alumni/$alumniId'
+    | '/dashboard/alumni'
+    | '/dashboard/student'
+    | '/alumni/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/donations'
+    | '/events'
+    | '/jobs'
+    | '/login'
+    | '/mentorship'
+    | '/alumni/$alumniId'
+    | '/dashboard/alumni'
+    | '/dashboard/student'
+    | '/alumni'
+  id:
+    | '__root__'
+    | '/'
+    | '/about'
+    | '/admin'
+    | '/donations'
+    | '/events'
+    | '/jobs'
+    | '/login'
+    | '/mentorship'
+    | '/alumni/$alumniId'
+    | '/dashboard/alumni'
+    | '/dashboard/student'
+    | '/alumni/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AboutRoute: typeof AboutRoute
+  AdminRoute: typeof AdminRoute
+  DonationsRoute: typeof DonationsRoute
+  EventsRoute: typeof EventsRoute
+  JobsRoute: typeof JobsRoute
+  LoginRoute: typeof LoginRoute
+  MentorshipRoute: typeof MentorshipRoute
+  AlumniAlumniIdRoute: typeof AlumniAlumniIdRoute
+  DashboardAlumniRoute: typeof DashboardAlumniRoute
+  DashboardStudentRoute: typeof DashboardStudentRoute
+  AlumniIndexRoute: typeof AlumniIndexRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +195,99 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/about': {
+      id: '/about'
+      path: '/about'
+      fullPath: '/about'
+      preLoaderRoute: typeof AboutRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/donations': {
+      id: '/donations'
+      path: '/donations'
+      fullPath: '/donations'
+      preLoaderRoute: typeof DonationsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/events': {
+      id: '/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof EventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/jobs': {
+      id: '/jobs'
+      path: '/jobs'
+      fullPath: '/jobs'
+      preLoaderRoute: typeof JobsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/login': {
+      id: '/login'
+      path: '/login'
+      fullPath: '/login'
+      preLoaderRoute: typeof LoginRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/mentorship': {
+      id: '/mentorship'
+      path: '/mentorship'
+      fullPath: '/mentorship'
+      preLoaderRoute: typeof MentorshipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alumni/': {
+      id: '/alumni/'
+      path: '/alumni'
+      fullPath: '/alumni/'
+      preLoaderRoute: typeof AlumniIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/alumni/$alumniId': {
+      id: '/alumni/$alumniId'
+      path: '/alumni/$alumniId'
+      fullPath: '/alumni/$alumniId'
+      preLoaderRoute: typeof AlumniAlumniIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/alumni': {
+      id: '/dashboard/alumni'
+      path: '/dashboard/alumni'
+      fullPath: '/dashboard/alumni'
+      preLoaderRoute: typeof DashboardAlumniRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/dashboard/student': {
+      id: '/dashboard/student'
+      path: '/dashboard/student'
+      fullPath: '/dashboard/student'
+      preLoaderRoute: typeof DashboardStudentRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AboutRoute: AboutRoute,
+  AdminRoute: AdminRoute,
+  DonationsRoute: DonationsRoute,
+  EventsRoute: EventsRoute,
+  JobsRoute: JobsRoute,
+  LoginRoute: LoginRoute,
+  MentorshipRoute: MentorshipRoute,
+  AlumniAlumniIdRoute: AlumniAlumniIdRoute,
+  DashboardAlumniRoute: DashboardAlumniRoute,
+  DashboardStudentRoute: DashboardStudentRoute,
+  AlumniIndexRoute: AlumniIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
